@@ -409,6 +409,9 @@ flowchart TD
     J --> M([Конец такта])
 ```
 
+![activity](activity.png)
+
+
 ---
 
 ## 7. Трассируемость: Use Case ↔ ТЗ ↔ Код
